@@ -8,6 +8,10 @@
 
 ## Problems I’ve Solved
 
+<!-- Coming soon -->
+
+## Algorithmic Problems I’ve Solved
+
 <p align="left">
   <a href="https://solved.ac/coco9797">
     <img height="150" src="https://mazassumnida.wtf/api/v2/generate_badge?boj=coco9797" alt="Solved.ac Profile"/>
