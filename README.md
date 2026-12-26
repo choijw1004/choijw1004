@@ -4,6 +4,12 @@
   <a href="https://dev.choijw1004.site/github/latest-1/"><img src="https://dev.choijw1004.site/github/latest-1.svg" width="70%" alt="최근 글 1"></a>
 </p>
 
+## Problems I’m Solving
+
+사용자의 검색 의도와 실제 검색 결과 간의 간극 - [Search Playground](https://github.com/choijw1004/search-playground)
+
+과부하 상황에서도 서비스를 유지하기 위한 유량 제어의 어려움에 관하여 - [『Site Reliability Engineering』을 읽으며](https://github.com/choijw1004/Site-Reliability-Engineering)
+
 ## Problems We’ve Solved
 
 제안 발표를 준비하며 느낀 평가자 관점의 피드백 부족 - [PitchPulse](https://github.com/Pitch-Pulse)
