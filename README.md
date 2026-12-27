@@ -31,6 +31,7 @@
 알고리즘 풀이를 커밋할 때마다 반복되는 문제 정보 입력 - [PS-Organizer](https://github.com/choijw1004/PS-organizer)
 
 머릿속 생각을 기술 블로그 초안으로 옮기는 어려움 - [초록](https://github.com/choijw1004/post-writer-agent)
+> AI 스킬 마켓플레이스 Agensi.io의 입점 제안을 받아 [CHO-LOG Technical Blog Writer](https://www.agensi.io/skills/cho-log-technical-blog-writer) 심사 통과 및 등록 완료
 
 개인 프로젝트 운영에 부족한 무료 서버 사양과 클라우드 비용 부담 - [Raspberry Pi Home Server](https://dev.choijw1004.site/1)
 
