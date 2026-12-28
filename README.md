@@ -4,7 +4,7 @@
   <a href="https://dev.choijw1004.site/github/latest-1/"><img src="https://dev.choijw1004.site/github/latest-1.svg" width="70%" alt="최근 글 1"></a>
 </p>
 
-## Problems I’m Solving
+## Things I’m Exploring
 
 사용자의 검색 의도와 실제 검색 결과 간의 간극 - [Search Playground](https://github.com/choijw1004/search-playground)
 
